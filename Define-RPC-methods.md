@@ -4,4 +4,4 @@ In the shared class library project (or in any source folder both the server and
 
 There are more options to configure the calling of the methods, e.g. setting the [timeout](https://github.com/Xenoage/RpcLib/wiki/Individual-timeouts) or [automatic retry](https://github.com/Xenoage/RpcLib/wiki/Automatic-retry).
 
-Proceed with implementing the client side.
+Proceed with [implementing the client side](https://github.com/Xenoage/RpcLib/wiki/Implement-the-client-side).
