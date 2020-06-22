@@ -2,7 +2,7 @@
 
 Normally, when an RPC command is called, it has a defined time period to execute. But when the timeout is hit (by default 30 seconds, but you can [configure](https://github.com/Xenoage/RpcLib/wiki/Individual-timeouts) it individually), the function call throws an exception with a timeout failure and is not tried automatically again.
 
-This can be changed for important commands, which should reach the other side as soon as it is online again, maybe even after restarting the computer. For this, when instantiating a stub class, an additional [`RpcRetryStrategy`](https://github.com/Xenoage/RpcLib/blob/master/RpcLib/Model/RpcRetryStrategy.cs) parameter can be given, which is `None` by default. There are two other strategies:
+This can be changed for important commands, which should reach the other side as soon as it is online again, maybe even after restarting the computer. For this, the [`RpcRetryStrategy`](https://github.com/Xenoage/RpcLib/blob/master/RpcLib/Model/RpcRetryStrategy.cs) enum can be used, which has the value `None` by default. There are two other strategies:
 
 * `RetryWhenOnline`: Runs the command as soon as the other peer is online again. When 10 commands with this flag are called, all 10 commands will be executed later in exactly this order. Example use case: A method to add credit to a bank account (when adding 5, 10 and 30 ct, at the very end the other peer should have received all 45 ct). See the [`IBankAccountRpc.AddMoney`](https://github.com/Xenoage/RpcLib/blob/master/Demos/RetryOnClientTest/BankShared/Rpc/IBankServerRpc.cs) function of the [RetryOnClientTest](https://github.com/Xenoage/RpcLib/wiki/Demos-using-retry-feature) demo project for a working example.
   
