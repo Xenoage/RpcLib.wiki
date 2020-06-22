@@ -6,3 +6,5 @@ interface IRemoteLogger : IRpcFunctions {
    Task SaveMessage(string message);
 }
 ```
+
+You can also change the default timeout for all functions which are not annotated in this way, by providing a value in the `RpcMain.InitRpcServer` or `RpcMain.InitRpcClient` method.
