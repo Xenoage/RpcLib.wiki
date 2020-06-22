@@ -1,5 +1,10 @@
 * [Home](https://github.com/Xenoage/RpcLib/wiki)
-* Features
+* Usage
+  * Setup project
+  * Define RPC methods
+  * Implement client
+  * Implement server
+* Special Features
   * [Timeouts](https://github.com/Xenoage/RpcLib/wiki/Individual-timeouts)
   * [Automatic retry](https://github.com/Xenoage/RpcLib/wiki/Automatic-retry)
 * [Customers](https://github.com/Xenoage/RpcLib/wiki/Customers)
