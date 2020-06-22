@@ -5,4 +5,4 @@
    * Call the `RpcInit.InitRpcClient` method for instantiating the RPC engine, using your client configuration (including the unique client ID and the URL of the server endpoint), an authentication method (e.g. HTTP Basic Auth) and a factory method which returns the concrete
    implementations of your client-side methods.
 
-Proceed with implementing the server side.
+Proceed with [implementing the server side](https://github.com/Xenoage/RpcLib/wiki/Implement-the-server-side).
