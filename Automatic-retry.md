@@ -12,7 +12,7 @@ When the other peer is online again, first the commands in this queue will be se
 
 ### Usage
 
-Using these retry strategies is very simple. Just annotate the function in your interface with the `RpcOptionsAttribute`, using the `TimeoutMs` parameter. Here is an example, using a service for saving log messages on the remote peer:
+Using these retry strategies is very simple. Just annotate the function in your interface with the `RpcOptionsAttribute`, using the `RetryStrategy ` parameter. Here is an example, using a service for saving log messages on the remote peer:
 
 ```cs
 interface IRemoteLogger : IRpcFunctions {
