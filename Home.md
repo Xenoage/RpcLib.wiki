@@ -5,3 +5,5 @@
 [![NuGet version (Xenoage.RpcLib)](https://img.shields.io/nuget/v/Xenoage.RpcLib.svg?style=flat-square)](https://www.nuget.org/packages/Xenoage.RpcLib/)
 
 _Early alpha version - more documentation will follow._
+
+See the menu on the right side for more information about specific features and demo projects.
