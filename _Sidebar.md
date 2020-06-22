@@ -2,7 +2,7 @@
 * [Usage](https://github.com/Xenoage/RpcLib/wiki/Usage)
   * [Setup project](https://github.com/Xenoage/RpcLib/wiki/Setup-project)
   * [Define RPC methods](https://github.com/Xenoage/RpcLib/wiki/Define-RPC-methods)
-  * Implement client
+  * [Implement client](https://github.com/Xenoage/RpcLib/wiki/Implement-the-client-side)
   * Implement server
 * Special Features
   * [Timeouts](https://github.com/Xenoage/RpcLib/wiki/Individual-timeouts)
