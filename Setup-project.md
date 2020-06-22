@@ -4,4 +4,4 @@
 2. An additional class library project is recommended, which is referenced by both the client and the server. This project is called `DemoShared` in the example code.
 3. Add a reference to this library to your projects, e.g. by using the NuGet GUI or by calling `dotnet add package Xenoage.RpcLib`
 
-Proceed with defining the RPC methods.
+Proceed with [defining the RPC methods](https://github.com/Xenoage/RpcLib/wiki/Define-RPC-methods).
