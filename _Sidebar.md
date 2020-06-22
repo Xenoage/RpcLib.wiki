@@ -1,5 +1,5 @@
 * [Home](https://github.com/Xenoage/RpcLib/wiki)
-* Usage
+* [Usage](https://github.com/Xenoage/RpcLib/wiki/Usage)
   * Setup project
   * Define RPC methods
   * Implement client
