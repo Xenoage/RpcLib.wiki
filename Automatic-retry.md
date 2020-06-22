@@ -23,6 +23,6 @@ interface IRemoteLogger : IRpcFunctions {
 
 ### Persisting the command queue
 
-The RPC engine needs some way to persist the remembered commands, but does not include an own database for this. So, when using one of the above strategies, an implementation of the `IRpcCommandBacklog` interface has to be provided when initializing the RPC peer, i.e. when calling `RpcMain.InitRpcServer` or `RpcMain.InitRpcClient`. See [`DemoRpcCommandBacklog`](https://github.com/Xenoage/RpcLib/blob/master/Demos/RetryOnClientTest/BankShared/Rpc/DemoRpcCommandBacklog.cs) for a very simple implementation using JSON files for persisting the queue.
+The RPC engine needs some way to persist the remembered commands, but does not include an own database for this. So, when using one of the above strategies, an implementation of the [`IRpcCommandBacklog`](https://github.com/Xenoage/RpcLib/blob/master/RpcLib/IRpcCommandBacklog.cs) interface has to be provided when initializing the RPC peer, i.e. when calling `RpcMain.InitRpcServer` or `RpcMain.InitRpcClient`. See [`DemoRpcCommandBacklog`](https://github.com/Xenoage/RpcLib/blob/master/Demos/RetryOnClientTest/BankShared/Rpc/DemoRpcCommandBacklog.cs) for a very simple implementation using JSON files for persisting the queue.
 
 In real world projects, it is recommended to save the commands in a database. The ascending 'ID' property and the 'TargetPeerID' property of the [`RpcCommand`](https://github.com/Xenoage/RpcLib/blob/master/RpcLib/Model/RpcCommand.cs) class can be used as the composite primary key for each command.
