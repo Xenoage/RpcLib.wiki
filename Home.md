@@ -6,4 +6,6 @@
 
 _Early alpha version - more documentation will follow._
 
+[[https://raw.githubusercontent.com/wiki/Xenoage/RpcLib/Drawings/RpcLib-Overview.png]]
+
 See the menu on the right side for more information about specific features and demo projects.
