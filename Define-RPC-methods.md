@@ -2,6 +2,6 @@ In the shared class library project (or in any source folder both the server and
    * All methods must return a `Task` or a `Task<T>`, because they are called asynchronously.
    * Both the return type (if any) and the parameters (if any) must be (de)serializable to/from JSON. Internally, we use the Newtonsoft.JSON library for (de)serialization. 
 
-There are more options to configure the calling of the methods, e.g. setting the [timeout](https://github.com/Xenoage/RpcLib/wiki/Individual-timeouts) or [automatic retry](https://github.com/Xenoage/RpcLib/wiki/Automatic-retry).
+There are more options to configure the calling of the methods, e.g. setting the [timeout](https://github.com/Xenoage/RpcLib/wiki/Individual-timeouts), [automatic retry](https://github.com/Xenoage/RpcLib/wiki/Automatic-retry) or [compression](https://github.com/Xenoage/RpcLib/wiki/Compression).
 
 Proceed with [implementing the client side](https://github.com/Xenoage/RpcLib/wiki/Implement-the-client-side).
