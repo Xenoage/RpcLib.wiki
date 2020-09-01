@@ -16,7 +16,7 @@ When initializing the library (both on [server](https://github.com/Xenoage/RpcLi
 ```cs
 RpcMain.InitRpcClient(/*...*/ new RpcSettings {
     Compression = RpcCompressionStrategy.Auto,
-	CompressionThresholdBytes = 1500
+    CompressionThresholdBytes = 1500
 });
 ```
 
