@@ -11,7 +11,7 @@ The setting `CompressionThresholdBytes` applies only, when the `Auto` strategy i
 
 ### Default settings
 
-When initializing the library (both on [server](https://github.com/Xenoage/RpcLib/blob/master/Demos/CompressionDemo/DemoServer/Startup.cs) side, using `RpcMain.InitRpcServer`, and [client](https://github.com/Xenoage/RpcLib/blob/master/Demos/CompressionDemo/DemoClient/Program.cs) side, using `RpcMain.InitRpcClient`), the default compression strategy can be given. Here is an example for the client:
+When initializing the library (both on [server](https://github.com/Xenoage/RpcLib/blob/master/Demos/CompressionDemo/DemoServer/Startup.cs) side, using `IServiceCollection.InitRpcServer`, and [client](https://github.com/Xenoage/RpcLib/blob/master/Demos/CompressionDemo/DemoClient/Program.cs) side, using `RpcMain.InitRpcClient`), the default compression strategy can be given. Here is an example for the client:
 
 ```cs
 RpcMain.InitRpcClient(/*...*/ new RpcSettings {
