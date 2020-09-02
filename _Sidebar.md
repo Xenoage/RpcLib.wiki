@@ -8,6 +8,7 @@
   * [Timeouts](https://github.com/Xenoage/RpcLib/wiki/Individual-timeouts)
   * [Automatic retry](https://github.com/Xenoage/RpcLib/wiki/Automatic-retry)
   * [Compression](https://github.com/Xenoage/RpcLib/wiki/Compression)
+  * [Thottling](https://github.com/Xenoage/RpcLib/wiki/Thottling)
 * [Demo projects](https://github.com/Xenoage/RpcLib/wiki/Demo-projects)
 * [Customers](https://github.com/Xenoage/RpcLib/wiki/Customers)
 * [Open issues](https://github.com/Xenoage/RpcLib/wiki/Open-issues)
