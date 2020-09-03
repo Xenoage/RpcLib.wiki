@@ -31,7 +31,7 @@ interface IRemoteLogger : IRpcFunctions {
 }
 ```
 
-The [CompressionDemo](https://github.com/Xenoage/RpcLib/blob/master/Demos/CompressionDemo/) project demonstrates this in the [ITextRpc](https://github.com/Xenoage/RpcLib/blob/master/Demos/CompressionDemo/DemoShared/Rpc/ITextRpc.cs) interface. When running the demo (starting the client and the server simultaneously) and having a look at the HTTP network traffic (using a tool like Fiddler for example), the effects can be observed.
+The [`CompressionDemo`](https://github.com/Xenoage/RpcLib/blob/master/Demos/CompressionDemo/) project demonstrates this in the [`ITextRpc`](https://github.com/Xenoage/RpcLib/blob/master/Demos/CompressionDemo/DemoShared/Rpc/ITextRpc.cs) interface. When running the demo (starting the client and the server simultaneously) and having a look at the HTTP network traffic (using a tool like Fiddler for example), the effects can be observed.
 
 ### Compression technique
 
