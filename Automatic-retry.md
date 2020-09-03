@@ -21,6 +21,10 @@ interface IRemoteLogger : IRpcFunctions {
 }
 ```
 
+### Return values
+
+Retryable commands may also return values, but of course this works only when the call works at the first attempt. Imagine a retryable command which fails for an hour because of missing internet connection, and then finally works when the internet is back. There is no calling context any more, to which the return value could be delivered, so it is just ignored.
+
 ### Persisting the command queue
 
 The RPC engine needs some way to persist the remembered commands, but does not include an own database for this. So, when using one of the above strategies, an implementation of the [`IRpcCommandBacklog`](https://github.com/Xenoage/RpcLib/blob/master/RpcLib/IRpcCommandBacklog.cs) interface has to be provided when initializing the RPC peer, i.e. when calling `RpcMain.InitRpcServer` or `RpcMain.InitRpcClient`. See [`DemoRpcCommandBacklog`](https://github.com/Xenoage/RpcLib/blob/master/Demos/RetryOnClientTest/BankShared/Rpc/DemoRpcCommandBacklog.cs) for a very simple implementation using JSON files for persisting the queue.
