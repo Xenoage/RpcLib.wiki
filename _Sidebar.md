@@ -7,8 +7,9 @@
 * Special Features
   * [Timeouts](https://github.com/Xenoage/RpcLib/wiki/Individual-timeouts)
   * [Automatic retry](https://github.com/Xenoage/RpcLib/wiki/Automatic-retry)
-  * [Compression](https://github.com/Xenoage/RpcLib/wiki/Compression)
   * [Throttling](https://github.com/Xenoage/RpcLib/wiki/Throttling)
+  * [Compression](https://github.com/Xenoage/RpcLib/wiki/Compression)
+  * [JSON serializer](https://github.com/Xenoage/RpcLib/wiki/JSON-serializer)
   * [Logging](https://github.com/Xenoage/RpcLib/wiki/Logging)
 * [Demo projects](https://github.com/Xenoage/RpcLib/wiki/Demo-projects)
 * [Customers](https://github.com/Xenoage/RpcLib/wiki/Customers)
